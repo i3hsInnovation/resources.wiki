@@ -1,0 +1,134 @@
+{| class="wikitable"
+! style="font-weight:bold; font-size:12px; font-family:Tahoma, Geneva, sans-serif !important;; background-color:#efedf2;" | Letter
+! style="font-weight:bold; font-size:12px; font-family:Tahoma, Geneva, sans-serif !important;; background-color:#efedf2;" | Title
+! style="text-align: center; font-weight:bold; font-size:12px; font-family:Tahoma, Geneva, sans-serif !important;; background-color:#efedf2;" | Why Use It
+! style="text-align: center; font-weight:bold; font-size:12px; font-family:Tahoma, Geneva, sans-serif !important;; background-color:#efedf2;" | Format
+! style="font-weight:bold; font-size:12px; font-family:Tahoma, Geneva, sans-serif !important;; background-color:#efedf2;" | Link
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | A
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="text-align: center; font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="text-align: center; font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | B
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="text-align: center; font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="text-align: center; font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | C
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="text-align: center; font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="text-align: center; font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | D
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | E
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | F
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | G
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | Git Hub
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | What is version control and why should I use it?  
+Understand the benefits of an automated version control system
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | Online 5 min exercise
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | https://swcarpentry.github.io/git-
+|-
+| 
+| 
+| 
+| 
+| 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | H
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | I
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | J
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | K
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | L
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | M
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-size:10px; font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | N
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | O
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | P
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | Python Basics
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | Python
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | Q
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | R
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | S
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|-
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | T
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+| style="font-family:Tahoma, Geneva, sans-serif !important;;" | 
+|}
