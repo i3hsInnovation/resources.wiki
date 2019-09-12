@@ -1,6 +1,4 @@
-# G
 
-***
 ## Git and Github
 
 |Title| Why use it?| Created by | Level | Link |
