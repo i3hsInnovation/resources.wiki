@@ -10,7 +10,7 @@
 |Title| Why use it?| Created by | Level | Link |
 |------|------------|------------|-------|-------|
 |Edu help | PyCharm Edu Edition is a free, easy & professional tool that helps you learn programming with Python. |RealPython | All | [Edu Edition](https://www.jetbrains.com/help/pycharm-edu/meet-pycharm-edu.html)|
-|quick start guide | Comprehensive guide starting with installation, configuration, working with source code, dealing with errors and debugging | Jet brains | Beginner | [Quick Start Guide](https://www.jetbrains.com/help/pycharm/quick-start-guide.html) |
+|quick start guide | Comprehensive guide starting with installation, configuration, reformatting and rearranging code and dealing with errors and debugging | Jet brains | Beginner | [Quick Start Guide](https://www.jetbrains.com/help/pycharm/quick-start-guide.html) |
 
 ## Python
 
