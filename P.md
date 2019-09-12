@@ -2,21 +2,20 @@
 
 |Title| Why use it?| Created by | Level | Link |
 |------|------------|------------|-------|-------|
-|PEP 8 | It is a set of rules for formatting your Python code to maximize its readability. |RealPython | All | (Guide)[https://www.python.org/dev/peps/pep-0008/] and (Introductory Videos)[https://realpython.com/lessons/what-pep-8-and-why-you-need-it/]
+|PEP 8 | It is a set of rules for formatting your Python code to maximize its readability. |RealPython | All | [Guide](https://www.python.org/dev/peps/pep-0008/) and [Videos](https://realpython.com/lessons/what-pep-8-and-why-you-need-it/) |
 
 
 ## Pycharm
 
 |Title| Why use it?| Created by | Level | Link |
 |------|------------|------------|-------|-------|
-|PyCharm Edu help | PyCharm Edu Edition is a free, easy & professional tool that helps you learn programming with Python. |RealPython | All | (Edu Edition)[https://www.jetbrains.com/help/pycharm-edu/meet-pycharm-edu.html]|
-
+|PyCharm Edu help | PyCharm Edu Edition is a free, easy & professional tool that helps you learn programming with Python. |RealPython | All | [Edu Edition](https://www.jetbrains.com/help/pycharm-edu/meet-pycharm-edu.html)|
 
 
 ## Python
 
 |Title| Why use it?| Created by | Level | Link |
 |------|------------|------------|-------|-------|
-|Style Guide for Python Code | The current version of this style-guide, PEP-8, is essentially a set of rules for how to format your Python code to maximize its readability.| Python Software Foundation | All| [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)|
+|Style Guide for Python Code | The current version of this style-guide, PEP-8, is essentially a set of rules for how to format your Python code to maximize its readability.| Python Software Foundation | All | [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)|
 
 
