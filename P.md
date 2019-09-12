@@ -7,6 +7,10 @@
 
 ## Pycharm
 
+|Title| Why use it?| Created by | Level | Link |
+|------|------------|------------|-------|-------|
+|PyCharm Edu help | PyCharm Edu Edition is a free, easy & professional tool that helps you learn programming with Python. |RealPython | All | (Edu Edition)[https://www.jetbrains.com/help/pycharm-edu/meet-pycharm-edu.html]|
+
 
 
 ## Python
