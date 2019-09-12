@@ -1,3 +1,10 @@
+## PEP 8 - Styling Python Code
+
+|Title| Why use it?| Created by | Level | Link |
+|------|------------|------------|-------|-------|
+|PEP 8 | It is a set of rules for how to format your Python code to maximize its readability. |RealPython | All | (Guide)[https://www.python.org/dev/peps/pep-0008/] and (Introductory Videos)[https://realpython.com/lessons/what-pep-8-and-why-you-need-it/]
+
+
 ## Pycharm
 
 
