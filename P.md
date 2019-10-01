@@ -4,6 +4,13 @@
 |------|------------|------------|-------|-------|
 |PEP 8 | It is a set of rules for formatting your Python code to maximize its readability. |RealPython | All | [Guide](https://www.python.org/dev/peps/pep-0008/) and [Videos](https://realpython.com/lessons/what-pep-8-and-why-you-need-it/) |
 
+## Programming with Python
+
+|Title| Why use it?| Created by | Level | Link |
+|------|------------|------------|-------|-------|
+|Programming with Python | This tutorial is set around using Python to analyse data using Arthritis Inflammation data the tutorial takes 6 and half hours to complete . |RealPython | All | [Software Carpentry Tutorial](http://swcarpentry.github.io/python-novice-inflammation/index.html) |
+
+
 
 ## Pycharm
 
