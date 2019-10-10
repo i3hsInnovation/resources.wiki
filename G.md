@@ -9,7 +9,8 @@
 |Crash Course for Beginners| Really useful introductory tutorial lasting 32 minutes in which you learn how to work in Git bash using key commands, understand how version controlling works from the staging area to commits, create branches and push repositories up to Git Hub. |Traversy Media | Beginner | [Youtube Video](https://www.youtube.com/watch?v=SWYqp7iY_Tc)|
 |Getting Started Version Control|19 minute video on 5 key commands for Git; Remote, Clone, Fetch, Pull and Push|Academind|Beginners|[Youtube Tutorial](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)|
 |Git Tutorial Part 2: Vocab (Repo, Staging, Commit, Push, Pull)|15 minute video on the key actions with Git |LearnWebCode|Basics|[Git Tutorial Part 2](https://youtu.be/n-p1RUmdl9M)|
-|Meerge & Rebase|16 minute video showing you the differences between MERGE and REBASE and learn how to use these commands in your projects |Academind|Intermediate|[Git Merge and Rebase](https://www.youtube.com/watch?v=CRlGDDprdOQ)|
+|Merge & Rebase|16 minute video showing you the differences between MERGE and REBASE and learn how to use these commands in your projects |Academind|Intermediate|[Git Merge and Rebase](https://www.youtube.com/watch?v=CRlGDDprdOQ)|
+|Introduction to Git cherry-pick| Git cherry-pick - when to use it and not use it|Dan Gitschooldude|Intermediate|[Introduction to Git cherry-pick](https://youtu.be/-ndmel-4wsk)|
 
 
 
