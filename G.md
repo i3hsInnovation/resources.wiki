@@ -11,6 +11,7 @@
 |Git Tutorial Part 2: Vocab (Repo, Staging, Commit, Push, Pull)|15 minute video on the key actions with Git |LearnWebCode|Basics|[Git Tutorial Part 2](https://youtu.be/n-p1RUmdl9M)|
 |Github Guides | YouTube Channel for GitHub, 1. Subscribe to the channel, 2. Getting Started with GitHub, 3. Github explore and star the topics, see the explore page fill up and go to Resources | GitHub | Beginner |[YouTube Channel](https://www.youtube.com/githubguides)|
 |Git Tutorial 7: What is HEAD? | Simple git tutorial explaining what is HEAD in git version control system.| Codebasics | Beginner | [YouTube Video](https://youtu.be/ZaI1co-rt9I) |
+|Git tutorial for Beginners | Fundamentals of the command line | Corey Schafer| Beginner | [YouTube Video](https://youtu.be/HVsySz-h9r4)|
 |Merge & Rebase|16 minute video showing you the differences between MERGE and REBASE and learn how to use these commands in your projects |Academind|Intermediate|[Git Merge and Rebase](https://www.youtube.com/watch?v=CRlGDDprdOQ)|
 |Introduction to Git cherry-pick| Git cherry-pick - when to use it and not use it|Dan Gitschooldude|Intermediate|[Introduction to Git cherry-pick](https://youtu.be/-ndmel-4wsk)|
 |Undoing Reverting Resetting Code|This video covers how to undo or revert a code change and how to reset your git branch to any previous commit id | Codebasics |Beginner|[Git tutorial 5 Undoing Reverting Resetting Code Changes](https://youtu.be/3dk3s4LK-Wg)|
