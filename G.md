@@ -12,8 +12,7 @@
 |Git Tutorial 7: What is HEAD? | Simple git tutorial explaining what is HEAD in git version control system.| Codebasics | Beginner | [YouTube Video](https://youtu.be/ZaI1co-rt9I) |
 |Merge & Rebase|16 minute video showing you the differences between MERGE and REBASE and learn how to use these commands in your projects |Academind|Intermediate|[Git Merge and Rebase](https://www.youtube.com/watch?v=CRlGDDprdOQ)|
 |Introduction to Git cherry-pick| Git cherry-pick - when to use it and not use it|Dan Gitschooldude|Intermediate|[Introduction to Git cherry-pick](https://youtu.be/-ndmel-4wsk)|
-
-|Undoing Reverting Resetting Code| |Codebasics |Beginner|[Git tutorial 5 Undoing Reverting Resetting Code Changes](https://youtu.be/3dk3s4LK-Wg)|
+|Undoing Reverting Resetting Code|This video covers how to undo or revert a code change and how to reset your git branch to any previous commit id | Codebasics |Beginner|[Git tutorial 5 Undoing Reverting Resetting Code Changes](https://youtu.be/3dk3s4LK-Wg)|
 
 
 
